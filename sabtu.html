@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selamat Hari Sabtu Gaes</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 28px 14px;
+
+        background: url("latar_bunga.jpeg") center center / cover fixed
+          no-repeat;
+
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      .post {
+        width: min(680px, 100%);
+        padding: 26px 22px 22px;
+        text-align: center;
+
+        background: rgba(255, 255, 255, 0.84);
+        border: 5px ridge #000000;
+        border-radius: 8px;
+
+        box-shadow: 0 4px 18px rgba(70, 55, 20, 0.25);
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        color: #da0000;
+
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2rem, 7vw, 3.7rem);
+        line-height: 1.12;
+        font-weight: bold;
+
+        text-shadow: 3px 3px 2px rgba(0, 0, 0, 0.22);
+      }
+
+      .images {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .images img {
+        width: min(250px, 43%);
+        height: 245px;
+        object-fit: cover;
+
+        border: 4px solid white;
+        outline: 1px solid #d5b75d;
+
+        box-shadow: 0 2px 7px rgba(0, 0, 0, 0.2);
+      }
+
+      .footer {
+        margin-top: 18px;
+        color: #28733c;
+        font-size: 1.15rem;
+        font-style: italic;
+        font-weight: bold;
+
+        text-shadow: 1px 1px white;
+      }
+
+      @media (max-width: 480px) {
+        .post {
+          padding: 20px 12px;
+        }
+
+        .images {
+          gap: 10px;
+        }
+
+        .images img {
+          width: min(220px, 44%);
+          height: 180px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="post">
+      <h1>
+        Selamat Hari<br />
+        Sabtu Gaes 🌹😜😜😜
+      </h1>
+
+      <div class="images">
+        <img src="love.jpeg" alt="" class="image" />
+
+        <img src="towewew.jpeg" alt="" class="image" />
+      </div>
+
+      <div class="footer">made by : briyy</div>
+    </main>
+  </body>
+</html>
